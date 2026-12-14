@@ -138,6 +138,12 @@
   <img src="./assets/trophies.svg" alt="Trophy Room" width="100%">
 </div>
 
+## 🧱 Contribution Wall
+
+<div align="center">
+  <img src="./assets/contribution-wall.svg" alt="Contribution Wall · uniform deep green" width="100%">
+</div>
+
 ## 🐍 Contribution Snake
 
 <picture>
