@@ -132,6 +132,12 @@
 
 
 
+## 🏅 Trophy Room
+
+<div align="center">
+  <img src="./assets/trophies.svg" alt="Trophy Room" width="100%">
+</div>
+
 ## 🐍 Contribution Snake
 
 <picture>
