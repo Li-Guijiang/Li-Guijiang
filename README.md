@@ -65,6 +65,38 @@
 
 
 
+## 🏆 Achievements
+
+<p align="center">
+  <img src="./assets/achievements/pull-shark.png" width="88" alt="Pull Shark">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/achievements/quickdraw.png" width="88" alt="Quickdraw">
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/achievements/yolo.png" width="88" alt="YOLO">
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><b>Pull Shark</b><br/><sub>合并 Pull Request</sub></td>
+    <td align="center" width="33%"><b>Quickdraw</b><br/><sub>5 分钟内关闭 issue</sub></td>
+    <td align="center" width="33%"><b>YOLO</b><br/><sub>无审查合并 PR</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub>以上均为 GitHub 官方成就，由真实操作获得 · 下一个目标：Pair Extraordinaire / Starstruck / Galaxy Brain</sub></p>
+
+
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Li-Guijiang/Li-Guijiang/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Li-Guijiang/Li-Guijiang/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/Li-Guijiang/Li-Guijiang/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+
+
 ## 🛠 Tech Stack
 
 **前端 & 交互**<br/>
