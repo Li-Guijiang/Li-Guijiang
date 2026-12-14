@@ -42,6 +42,14 @@
 
 
 
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="./assets/stats.svg" alt="GitHub stats · contribution heatmap" width="100%">
+</div>
+
+
+
 ## 🛠 Tech Stack
 
 **前端 & 交互**<br/>
