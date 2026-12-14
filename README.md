@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Li--Guijiang-1B1B22?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/static/v1?label=GitHub&amp;message=Li--Guijiang&amp;color=1B1B22&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://liguijiang.com/yxl"><img alt="Website" src="https://img.shields.io/badge/Website-liguijiang.com%2Fyxl-7FD8C4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://orcid.org/0009-0001-2552-7840"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0001--2552--7840-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
 </p>
