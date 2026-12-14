@@ -1,54 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Trophy Room">
-  <defs>
-    <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#141319"/><stop offset="100%" stop-color="#1E1B26"/></linearGradient>
-    <pattern id="tgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.018"/></pattern>
-  </defs>
-  <rect width="1200" height="230" fill="#0F0E13"/>
-  <rect x="18" y="18" width="1164" height="194" rx="18" fill="url(#tbg)" stroke="#2E2B3A" stroke-width="1.3"/>
+  <defs><linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#141319"/><stop offset="100%" stop-color="#1E1B26"/></linearGradient>
+  <pattern id="tgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.018"/></pattern></defs>
+  <rect width="1200" height="230" fill="#07070A"/><rect x="18" y="18" width="1164" height="194" rx="18" fill="url(#tbg)" stroke="#2E2B3A" stroke-width="1.3"/>
   <rect x="18" y="18" width="1164" height="194" rx="18" fill="url(#tgrid)"/>
   <text x="40" y="52" font-family="'Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#F5EADF">Trophy Room</text>
   <text x="40" y="72" font-family="monospace" font-size="10.5" fill="#8A8295">由真实数据自动生成的战绩墙 · 更新时间 2026.12</text>
-  <g>
-  <rect x="40" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
+  <g><rect x="40" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
   <circle cx="124" cy="112" r="26" fill="none" stroke="#39D353" stroke-width="2.5" opacity="0.8"/>
   <circle cx="124" cy="112" r="20" fill="#39D353" opacity="0.16"/>
   <text x="124" y="119" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#39D353">★</text>
-  <text x="124" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">104,589</text>
-  <text x="124" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">CONTRIBUTIONS</text>
-</g><g>
-  <rect x="228" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
+  <text x="124" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">104,596</text>
+  <text x="124" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">CONTRIBUTIONS</text></g><g><rect x="228" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
   <circle cx="312" cy="112" r="26" fill="none" stroke="#F08A6B" stroke-width="2.5" opacity="0.8"/>
   <circle cx="312" cy="112" r="20" fill="#F08A6B" opacity="0.16"/>
   <text x="312" y="119" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#F08A6B">★</text>
-  <text x="312" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">104,539</text>
-  <text x="312" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">COMMITS</text>
-</g><g>
-  <rect x="416" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
+  <text x="312" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">104,544</text>
+  <text x="312" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">COMMITS</text></g><g><rect x="416" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
   <circle cx="500" cy="112" r="26" fill="none" stroke="#7FD8C4" stroke-width="2.5" opacity="0.8"/>
   <circle cx="500" cy="112" r="20" fill="#7FD8C4" opacity="0.16"/>
   <text x="500" y="119" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#7FD8C4">★</text>
   <text x="500" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">18</text>
-  <text x="500" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">MERGED PRS</text>
-</g><g>
-  <rect x="604" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
+  <text x="500" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">MERGED PRS</text></g><g><rect x="604" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
   <circle cx="688" cy="112" r="26" fill="none" stroke="#E8B97D" stroke-width="2.5" opacity="0.8"/>
   <circle cx="688" cy="112" r="20" fill="#E8B97D" opacity="0.16"/>
   <text x="688" y="119" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#E8B97D">★</text>
-  <text x="688" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">24</text>
-  <text x="688" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">REPOS</text>
-</g><g>
-  <rect x="792" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
+  <text x="688" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">26</text>
+  <text x="688" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">REPOS</text></g><g><rect x="792" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
   <circle cx="876" cy="112" r="26" fill="none" stroke="#B69CFF" stroke-width="2.5" opacity="0.8"/>
   <circle cx="876" cy="112" r="20" fill="#B69CFF" opacity="0.16"/>
   <text x="876" y="119" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#B69CFF">★</text>
-  <text x="876" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">28</text>
-  <text x="876" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">STARS</text>
-</g><g>
-  <rect x="980" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
+  <text x="876" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">27</text>
+  <text x="876" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">STARS</text></g><g><rect x="980" y="70" width="168" height="120" rx="16" fill="#17151E" stroke="#2E2B3A"/>
   <circle cx="1064" cy="112" r="26" fill="none" stroke="#FF9BCB" stroke-width="2.5" opacity="0.8"/>
   <circle cx="1064" cy="112" r="20" fill="#FF9BCB" opacity="0.16"/>
   <text x="1064" y="119" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#FF9BCB">★</text>
   <text x="1064" y="158" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="700" fill="#F5EADF">1</text>
-  <text x="1064" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">FOLLOWERS</text>
-</g>
+  <text x="1064" y="176" text-anchor="middle" font-family="monospace" font-size="9" fill="#8A8295" letter-spacing="1">FOLLOWERS</text></g>
 </svg>
