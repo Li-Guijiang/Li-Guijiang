@@ -14,7 +14,7 @@
   <text x="64" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">YXL</text>
   <text x="381" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">TS</text>
   <text x="64" y="170" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Long-term memory and media infrastructure.</text>
-  <text x="64" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/YXL</text>
+  <text x="64" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /YXL</text>
   <text x="381" y="212" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="421" y="108" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -22,7 +22,7 @@
   <text x="441" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">DreamAI</text>
   <text x="758" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
   <text x="441" y="170" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">General-purpose AI assistant.</text>
-  <text x="441" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/DreamAI</text>
+  <text x="441" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /DreamAI</text>
   <text x="758" y="212" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="798" y="108" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -30,7 +30,7 @@
   <text x="818" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">CyberLife</text>
   <text x="1135" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
   <text x="818" y="170" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Embodied bionic platform.</text>
-  <text x="818" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/CyberLife</text>
+  <text x="818" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /CyberLife</text>
   <text x="1135" y="212" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="44" y="248" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -38,7 +38,7 @@
   <text x="64" y="280" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fanzha-ai</text>
   <text x="381" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
   <text x="64" y="310" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">OpenAI-compatible anti-fraud proxy.</text>
-  <text x="64" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/fanzha-ai</text>
+  <text x="64" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /fanzha-ai</text>
   <text x="381" y="352" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="421" y="248" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -46,7 +46,7 @@
   <text x="441" y="280" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">hackingtool</text>
   <text x="758" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">—</text>
   <text x="441" y="310" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Security toolkit collection (fork).</text>
-  <text x="441" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/hackingtool</text>
+  <text x="441" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /hackingtool</text>
   <text x="758" y="352" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="798" y="248" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -54,7 +54,7 @@
   <text x="818" y="280" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">Social-Worker-Database</text>
   <text x="1135" y="278" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">—</text>
   <text x="818" y="310" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">OSINT query index (for study).</text>
-  <text x="818" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/Social-Worker-Database</text>
+  <text x="818" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /Social-Worker-Database</text>
   <text x="1135" y="352" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="44" y="388" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -62,7 +62,7 @@
   <text x="64" y="420" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">CS-GO</text>
   <text x="381" y="418" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#8FA7FF">ASP</text>
   <text x="64" y="450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Dustline — playable Windows build.</text>
-  <text x="64" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/CS-GO</text>
+  <text x="64" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /CS-GO</text>
   <text x="381" y="492" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="421" y="388" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -70,7 +70,7 @@
   <text x="441" y="420" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fire-smoke-detection</text>
   <text x="758" y="418" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
   <text x="441" y="450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Real-time fire and smoke detection.</text>
-  <text x="441" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/fire-smoke-detection</text>
+  <text x="441" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /fire-smoke-detection</text>
   <text x="758" y="492" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="798" y="388" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -78,7 +78,7 @@
   <text x="818" y="420" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">SmartManufacturing</text>
   <text x="1135" y="418" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
   <text x="818" y="450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Smart factory operations platform.</text>
-  <text x="818" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/SmartManufacturing</text>
+  <text x="818" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /SmartManufacturing</text>
   <text x="1135" y="492" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="44" y="528" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -86,7 +86,7 @@
   <text x="64" y="560" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fengxiangxi-website</text>
   <text x="381" y="558" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#7FE3FF">VUE</text>
   <text x="64" y="590" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Digital village platform.</text>
-  <text x="64" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/fengxiangxi-website</text>
+  <text x="64" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /fengxiangxi-website</text>
   <text x="381" y="632" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="421" y="528" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -94,7 +94,7 @@
   <text x="441" y="560" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">Dream-Space</text>
   <text x="758" y="558" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">TS</text>
   <text x="441" y="590" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">An evolving digital realm.</text>
-  <text x="441" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/Dream-Space</text>
+  <text x="441" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /Dream-Space</text>
   <text x="758" y="632" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
   <rect x="798" y="528" width="357" height="126" rx="12" fill="#070D0E" stroke="#1B3A4A"/>
@@ -102,7 +102,7 @@
   <text x="818" y="560" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">TSP · GA/PSO/ACO</text>
   <text x="1135" y="558" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
   <text x="818" y="590" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Optimization comparison study.</text>
-  <text x="818" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/TSP</text>
+  <text x="818" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: /TSP</text>
   <text x="1135" y="632" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g>
 </svg>
