@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./assets/banner.svg" alt="Dream · Li-Guijiang" width="100%">
+</div>
+
+<div align="center">
   <a href="https://github.com/Li-Guijiang"><img src="./assets/terminal.svg" alt="Dream · Li-Guijiang · terminal profile" width="100%"></a>
   <img src="./assets/typing.svg" alt="Dream · full-stack developer" width="100%">
 </div>
@@ -41,15 +45,19 @@
 | 🛡️ 安全 / 黑客工具研究 | 学习与实验 |
 | 🎮 独立游戏 & 3D 场景 | 持续折腾 |
 
+## 🛠 Tech Stack
 
+**前端 & 交互**<br/>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img alt="Framer Motion" src="https://img.shields.io/badge/Framer Motion-0055FF?style=flat-square&logo=framer&logoColor=white">
 
-## 📊 GitHub Stats
+**后端 & 运维**<br/>
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"> <img alt="PM2" src="https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white">
 
-<div align="center">
-  <img src="./assets/stats.svg" alt="GitHub stats · contribution heatmap" width="100%">
-</div>
+**数据 & AI**<br/>
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square"> <img alt="3D 高斯泼溅" src="https://img.shields.io/badge/3D 高斯泼溅-6B4FA3?style=flat-square">
 
-
+**设计 & 创作**<br/>
+<img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white"> <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"> <img alt="Premiere Pro" src="https://img.shields.io/badge/Premiere Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white"> <img alt="视觉小说 UI" src="https://img.shields.io/badge/视觉小说 UI-F08A6B?style=flat-square">
 
 ## 🚀 Featured Projects
 
@@ -110,6 +118,18 @@
 
 </details>
 
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="./assets/stats.svg" alt="GitHub stats · contribution heatmap" width="100%">
+</div>
+
+## 🧬 Language Arsenal
+
+<div align="center">
+  <img src="./assets/languages.svg" alt="Language Arsenal" width="100%">
+</div>
+
 ## 🏆 Achievements
 
 <p align="center">
@@ -129,8 +149,6 @@
 </table>
 
 <p align="center"><sub>以上均为 GitHub 官方成就，由真实操作获得 · 下一个目标：Pair Extraordinaire / Starstruck / Galaxy Brain</sub></p>
-
-
 
 ## 🏅 Trophy Room
 
@@ -152,25 +170,6 @@
   <img alt="github contribution grid snake" src="https://raw.githubusercontent.com/Li-Guijiang/Li-Guijiang/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-
-
-## 🛠 Tech Stack
-
-**前端 & 交互**<br/>
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img alt="Framer Motion" src="https://img.shields.io/badge/Framer Motion-0055FF?style=flat-square&logo=framer&logoColor=white">
-
-**后端 & 运维**<br/>
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white"> <img alt="PM2" src="https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white">
-
-**数据 & AI**<br/>
-<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"> <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square"> <img alt="3D 高斯泼溅" src="https://img.shields.io/badge/3D 高斯泼溅-6B4FA3?style=flat-square">
-
-**设计 & 创作**<br/>
-<img alt="Blender" src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white"> <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"> <img alt="Premiere Pro" src="https://img.shields.io/badge/Premiere Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white"> <img alt="视觉小说 UI" src="https://img.shields.io/badge/视觉小说 UI-F08A6B?style=flat-square">
-
-
-
-
 ## 📫 Contact
 
 <p>
@@ -184,4 +183,3 @@
 <div align="center">
   <sub>README designed &amp; generated with ❤️ by Dream · powered by DeepSeek Harness</sub>
 </div>
-

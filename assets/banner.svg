@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Dream · Li-Guijiang">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F6E27A"/><stop offset="45%" stop-color="#E8C55A"/><stop offset="100%" stop-color="#C9A227"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C0C10"/><stop offset="55%" stop-color="#121116"/><stop offset="100%" stop-color="#1A1714"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="78%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#F6E27A" stop-opacity="0.16"/><stop offset="100%" stop-color="#F6E27A" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fine" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.015"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="250" fill="#07070A"/>
+  <rect x="14" y="14" width="1172" height="222" rx="18" fill="url(#bg)" stroke="#3A3226" stroke-width="1.2"/>
+  <rect x="14" y="14" width="1172" height="222" rx="18" fill="url(#fine)"/>
+  <rect x="14" y="14" width="1172" height="222" rx="18" fill="url(#halo)"/>
+  <rect x="14" y="14" width="1172" height="3" rx="1.5" fill="url(#gold)" opacity="0.85"/>
+
+  <!-- left -->
+  <text x="64" y="66" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11" fill="#C9A227" letter-spacing="4">PORTFOLIO · 2026</text>
+  <text x="62" y="132" font-family="Georgia,'Noto Serif SC',serif" font-size="64" font-weight="700" fill="url(#gold)" letter-spacing="6">DREAM</text>
+  <text x="66" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="16" fill="#E7DCC8" letter-spacing="2">李贵江 · LI-GUIJIANG</text>
+  <text x="66" y="194" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10.5" fill="#8A8295" letter-spacing="1.5">FULL-STACK ENGINEER · AI · 3D WEB · PRODUCT</text>
+  <line x1="66" y1="210" x2="560" y2="210" stroke="#3A3226" stroke-width="1"/>
+  <text x="66" y="228" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6E6658" letter-spacing="2">BUILDING THINGS THAT CAN RUN</text>
+
+  <!-- right emblem -->
+  <circle cx="995" cy="126" r="66" fill="none" stroke="url(#gold)" stroke-width="1.6" opacity="0.85"/>
+  <circle cx="995" cy="126" r="55" fill="#12100D" stroke="#3A3226" stroke-width="1"/>
+  <text x="995" y="146" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="url(#gold)">D</text>
+  <path d="M914 96 C900 116 900 146 914 166" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.55"/>
+  <path d="M1076 96 C1090 116 1090 146 1076 166" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.55"/>
+  <text x="995" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#8A8295" letter-spacing="3">EST. 2025 · CHINA</text>
+</svg>
