@@ -195,12 +195,12 @@ $ cat /etc/motto
 
 ```bash
 $ git -C YXL log --oneline -6
-1f975aa fix(developer): 网名统一为 Dream（去除表情）
-7b43f9e feat(notice): 公告专属留言板 + 弹窗视觉小说双栏改版
-926bb47 fix(developer): 移除学校信息、真名仅标题出现、游戏文案去杨小丽
-4a4f815 chore(about): 名片 alt 文案使用网名 Dream👀
-b956317 fix(developer): 公开露出统一使用网名 Dream👀
-e1ce199 fix(developer): 头像策略调整，证件照下线
+1f975aa fix(developer): 
+7b43f9e feat(notice): 
+926bb47 fix(developer): 
+4a4f815 chore(about): 
+b956317 fix(developer): 
+e1ce199 fix(developer): 
 
 $ tree -L 1
 CyberLife
