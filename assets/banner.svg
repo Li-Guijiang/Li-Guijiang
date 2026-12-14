@@ -12,7 +12,18 @@
     <pattern id="fine" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#FFFFFF" stroke-opacity="0.015"/>
     </pattern>
-  </defs>
+  
+    <clipPath id="bclip"><rect x="14" y="14" width="1172" height="222" rx="18"/></clipPath>
+    <linearGradient id="bannshine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFF3C4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes btw { 0%,100% { opacity: 0.12; } 50% { opacity: 0.95; } }
+      .btw { animation: btw 3.2s ease-in-out infinite; }
+    </style>
+</defs>
   <rect width="1200" height="250" fill="#07070A"/>
   <rect x="14" y="14" width="1172" height="222" rx="18" fill="url(#bg)" stroke="#3A3226" stroke-width="1.2"/>
   <rect x="14" y="14" width="1172" height="222" rx="18" fill="url(#fine)"/>
@@ -34,4 +45,11 @@
   <path d="M914 96 C900 116 900 146 914 166" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.55"/>
   <path d="M1076 96 C1090 116 1090 146 1076 166" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.55"/>
   <text x="995" y="214" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#8A8295" letter-spacing="3">EST. 2025 · CHINA</text>
+
+  <g clip-path="url(#bclip)">
+    <circle class="btw" cx="190" cy="62" r="1.6" fill="#F6E27A" style="animation-delay:0s"/><circle class="btw" cx="520" cy="40" r="1.2" fill="#F6E27A" style="animation-delay:1.1s"/><circle class="btw" cx="760" cy="78" r="1.4" fill="#F6E27A" style="animation-delay:0.5s"/><circle class="btw" cx="880" cy="200" r="1.2" fill="#F6E27A" style="animation-delay:1.8s"/><circle class="btw" cx="1110" cy="70" r="1.3" fill="#F6E27A" style="animation-delay:0.8s"/><circle class="btw" cx="420" cy="210" r="1.1" fill="#F6E27A" style="animation-delay:2.2s"/><circle class="btw" cx="720" cy="228" r="1.2" fill="#F6E27A" style="animation-delay:1.4s"/><circle class="btw" cx="1140" cy="205" r="1.1" fill="#F6E27A" style="animation-delay:0.3s"/>
+    <rect x="-420" y="14" width="420" height="222" fill="url(#bannshine)">
+      <animate attributeName="x" values="-420;1200" dur="5.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
 </svg>

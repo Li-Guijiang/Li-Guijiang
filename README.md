@@ -3,6 +3,11 @@
 </div>
 
 <div align="center">
+  <img src="./assets/status.svg" alt="currently building" width="100%">
+  <img src="./assets/marquee.svg" alt="tech marquee" width="100%">
+</div>
+
+<div align="center">
   <a href="https://github.com/Li-Guijiang"><img src="./assets/terminal.svg" alt="Dream · Li-Guijiang · terminal profile" width="100%"></a>
   <img src="./assets/typing.svg" alt="Dream · full-stack developer" width="100%">
 </div>
