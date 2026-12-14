@@ -50,6 +50,21 @@
 
 
 
+## 🚀 Featured Projects
+
+<div align="center">
+  <img src="./assets/projects.svg" alt="Featured projects" width="100%">
+</div>
+
+- [**YXL**](https://github.com/Li-Guijiang/YXL) — 为重要的人长期维护的专属站点：Next.js + FastAPI + MySQL，相册式图库与三维学院场景。
+- [**DreamAI**](https://github.com/Li-Guijiang/DreamAI) — 通用 AI 助手：帮助每个人清晰地思考、自由地创造，并对世界保持好奇。
+- [**CyberLife**](https://github.com/Li-Guijiang/CyberLife) — 八肢体仿生平台：步态生成、BCI / IMU 融合、全景视觉与 FEC 鲁棒传输。
+- [**fire-smoke-detection-yolov8**](https://github.com/Li-Guijiang/fire-smoke-detection-yolov8) — 基于 YOLOv8 的火焰与烟雾实时检测（Ultralytics + OpenCV）。
+- [**SmartManufacturing**](https://github.com/Li-Guijiang/SmartManufacturing) — 智能制造管理平台：智能工厂运营、数字化产线与数据管理。
+- [**Dream-Space**](https://github.com/Li-Guijiang/Dream-Space) — 持续生长的数字空间，用技术记录青春与柔软的想象。
+
+
+
 ## 🛠 Tech Stack
 
 **前端 & 交互**<br/>
