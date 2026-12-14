@@ -50,7 +50,7 @@
   <text x="758" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#5E566B">view →</text>
 </g><g>
   <rect x="798" y="256" width="357" height="134" rx="14" fill="#17151E" stroke="#2E2B3A" stroke-width="1"/>
-  <text x="818" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#F2C79B">TSP · GA / PSO / ACO</text>
+  <text x="818" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#F2C79B">Social-Worker-Database</text>
   <text x="1135" y="286" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#94A3B8"></text>
   <text x="818" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#9C93A8">公开社工库查询站点与 Telegram 工具汇编（学习用途）。</text>
   <circle cx="824" cy="364" r="3.6" fill="#94A3B8"/>
@@ -66,7 +66,7 @@
   <text x="381" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#5E566B">view →</text>
 </g><g>
   <rect x="421" y="404" width="357" height="134" rx="14" fill="#17151E" stroke="#2E2B3A" stroke-width="1"/>
-  <text x="441" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#F2C79B">TSP · GA / PSO / ACO</text>
+  <text x="441" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#F2C79B">fire-smoke-detection-y…</text>
   <text x="758" y="434" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
   <text x="441" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#9C93A8">YOLOv8 火焰与烟雾实时检测。</text>
   <circle cx="447" cy="512" r="3.6" fill="#3572A5"/>

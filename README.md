@@ -15,7 +15,7 @@
   <img alt="Stars" src="https://img.shields.io/github/stars/Li-Guijiang?style=for-the-badge&color=E8B97D&labelColor=1B1B22&label=Stars">
 </p>
 
-<h2 align="center">你好，我是 Dream👀 <sub>李贵江</sub></h2>
+<h2 align="center">你好，我是 Dream <sub>李贵江</sub></h2>
 
 <p align="center">
   全栈开发者 · AI 应用 · 3D Web · 剧情 RPG 企划中<br/>
@@ -170,6 +170,6 @@
 > 建站、合作、技术交流都欢迎。也可以来我的站点，在开发者公告下面留句话。
 
 <div align="center">
-  <sub>README designed &amp; generated with ❤️ by Dream👀 · powered by DeepSeek Harness</sub>
+  <sub>README designed &amp; generated with ❤️ by Dream · powered by DeepSeek Harness</sub>
 </div>
 
