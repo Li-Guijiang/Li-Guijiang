@@ -4,13 +4,13 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Li-Guijiang-1B1B22?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Li--Guijiang-1B1B22?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://liguijiang.com/yxl"><img alt="Website" src="https://img.shields.io/badge/Website-liguijiang.com%2Fyxl-7FD8C4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://orcid.org/0009-0001-2552-7840"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0001--2552--7840-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Li-Guijiang?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-21-1F6FEB?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Li-Guijiang?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-22-1F6FEB?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/Li-Guijiang"><img alt="Followers" src="https://img.shields.io/github/followers/Li-Guijiang?style=for-the-badge&color=F08A6B&labelColor=1B1B22"></a>
   <img alt="Stars" src="https://img.shields.io/github/stars/Li-Guijiang?style=for-the-badge&color=E8B97D&labelColor=1B1B22&label=Stars">
 </p>
@@ -113,7 +113,7 @@
 ## 🏆 Achievements
 
 <p align="center">
-  <img src="./assets/achievements/pull-shark.png" width="88" alt="Pull Shark">
+  <img src="./assets/achievements/pull-shark-bronze.png" width="88" alt="Pull Shark">
   &nbsp;&nbsp;&nbsp;
   <img src="./assets/achievements/quickdraw.png" width="88" alt="Quickdraw">
   &nbsp;&nbsp;&nbsp;
@@ -122,7 +122,7 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><b>Pull Shark</b><br/><sub>合并 Pull Request</sub></td>
+    <td align="center" width="33%"><b>Pull Shark</b><br/><sub>Bronze · 合并 Pull Request</sub></td>
     <td align="center" width="33%"><b>Quickdraw</b><br/><sub>5 分钟内关闭 issue</sub></td>
     <td align="center" width="33%"><b>YOLO</b><br/><sub>无审查合并 PR</sub></td>
   </tr>
