@@ -10,6 +10,11 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="sclip"><rect x="18" y="18" width="1164" height="344" rx="20"/></clipPath>
+<style>
+
+      @keyframes ssheen { from { transform: translateX(0); } to { transform: translateX(1580px); } }
+      .ssheen { animation: ssheen 6.5s linear infinite; }
+</style>
 </defs>
   <rect x="18" y="18" width="1164" height="344" rx="20" fill="url(#bg2)" stroke="#2E2B3A" stroke-width="1.4"/>
   <rect x="18" y="18" width="1164" height="344" rx="20" fill="url(#grid2)"/>
@@ -36,8 +41,6 @@
   <text x="566" y="262.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#8A8295">More</text>
 
   <g clip-path="url(#sclip)">
-    <rect x="-380" y="18" width="380" height="344" fill="url(#sheen)">
-      <animate attributeName="x" values="-380;1200" dur="6.5s" repeatCount="indefinite"/>
-    </rect>
+    <rect class="ssheen" x="-380" y="18" width="380" height="344" fill="url(#sheen)"/>
   </g>
 </svg>

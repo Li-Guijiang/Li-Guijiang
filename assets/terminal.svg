@@ -13,6 +13,13 @@
       <stop offset="100%" stop-color="#7FD8C4" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="tclip"><rect x="18" y="18" width="1164" height="624" rx="22"/></clipPath>
+<style>
+
+      @keyframes tscan { 0% { transform: translateY(0); } 100% { transform: translateY(500px); } }
+      .tscan { animation: tscan 7.5s linear infinite; }
+      @keyframes pulseGlow { 0%,100% { opacity: 0.35; } 50% { opacity: 0.9; } }
+      .tglow { animation: pulseGlow 4s ease-in-out infinite; }
+</style>
 </defs>
 
   <rect width="1200" height="660" fill="#0F0E13"/>
@@ -49,8 +56,6 @@
   </rect>
 
   <g clip-path="url(#tclip)">
-    <rect x="18" y="62" width="1164" height="52" fill="url(#scanline)">
-      <animate attributeName="y" values="62;560;62" dur="7.5s" repeatCount="indefinite"/>
-    </rect>
+    <rect class="tscan" x="18" y="62" width="1164" height="52" fill="url(#scanline)"/>
   </g>
 </svg>
