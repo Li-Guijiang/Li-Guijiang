@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Backers and affiliations">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#030607"/><stop offset="100%" stop-color="#0A1211"/></linearGradient>
+    <pattern id="sgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#38D9FF" stroke-opacity="0.035"/></pattern>
+    <style>
+      @keyframes spulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+      .sp { animation: spulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="1200" height="320" fill="#020404"/>
+  <rect x="12" y="10" width="1176" height="300" rx="16" fill="url(#sbg)" stroke="#1B3A4A" stroke-width="1.2"/>
+  <rect x="12" y="10" width="1176" height="300" rx="16" fill="url(#sgrid)"/>
+  <circle class="sp" cx="44" cy="40" r="4" fill="#FFB86B"/>
+  <text x="58" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="12" font-weight="700" fill="#38D9FF" letter-spacing="2">BACKERS &amp; AFFILIATIONS</text>
+  <text x="1160" y="44" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">community / initiatives</text>
+  <line x1="34" y1="58" x2="1166" y2="58" stroke="#1B3A4A"/>
+
+  <text x="40" y="92" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#6F8FA6" letter-spacing="1.5">BACKERS</text>
+  <g>
+  <circle cx="132" cy="126" r="19" fill="#0A1518" stroke="#38D9FF" stroke-width="1.6"/>
+  <circle cx="132" cy="123" r="8" fill="#38D9FF" opacity="0.28"/>
+  <rect x="123" y="118" width="5" height="5" rx="1" fill="#38D9FF"/>
+  <rect x="136" y="118" width="5" height="5" rx="1" fill="#38D9FF"/>
+  <rect x="126" y="130" width="12" height="3" rx="1.5" fill="#38D9FF" opacity="0.8"/>
+</g><g>
+  <circle cx="178" cy="126" r="19" fill="#0A1518" stroke="#FFB86B" stroke-width="1.6"/>
+  <circle cx="178" cy="123" r="8" fill="#FFB86B" opacity="0.28"/>
+  <rect x="169" y="118" width="5" height="5" rx="1" fill="#FFB86B"/>
+  <rect x="182" y="118" width="5" height="5" rx="1" fill="#FFB86B"/>
+  <rect x="172" y="130" width="12" height="3" rx="1.5" fill="#FFB86B" opacity="0.8"/>
+</g><g>
+  <circle cx="224" cy="126" r="19" fill="#0A1518" stroke="#7FE3FF" stroke-width="1.6"/>
+  <circle cx="224" cy="123" r="8" fill="#7FE3FF" opacity="0.28"/>
+  <rect x="215" y="118" width="5" height="5" rx="1" fill="#7FE3FF"/>
+  <rect x="228" y="118" width="5" height="5" rx="1" fill="#7FE3FF"/>
+  <rect x="218" y="130" width="12" height="3" rx="1.5" fill="#7FE3FF" opacity="0.8"/>
+</g><g>
+  <circle cx="270" cy="126" r="19" fill="#0A1518" stroke="#E8D8C3" stroke-width="1.6"/>
+  <circle cx="270" cy="123" r="8" fill="#E8D8C3" opacity="0.28"/>
+  <rect x="261" y="118" width="5" height="5" rx="1" fill="#E8D8C3"/>
+  <rect x="274" y="118" width="5" height="5" rx="1" fill="#E8D8C3"/>
+  <rect x="264" y="130" width="12" height="3" rx="1.5" fill="#E8D8C3" opacity="0.8"/>
+</g><g>
+  <circle cx="316" cy="126" r="19" fill="#0A1518" stroke="#1FB6D9" stroke-width="1.6"/>
+  <circle cx="316" cy="123" r="8" fill="#1FB6D9" opacity="0.28"/>
+  <rect x="307" y="118" width="5" height="5" rx="1" fill="#1FB6D9"/>
+  <rect x="320" y="118" width="5" height="5" rx="1" fill="#1FB6D9"/>
+  <rect x="310" y="130" width="12" height="3" rx="1.5" fill="#1FB6D9" opacity="0.8"/>
+</g><g>
+  <circle cx="362" cy="126" r="19" fill="#0A1518" stroke="#FFD23F" stroke-width="1.6"/>
+  <circle cx="362" cy="123" r="8" fill="#FFD23F" opacity="0.28"/>
+  <rect x="353" y="118" width="5" height="5" rx="1" fill="#FFD23F"/>
+  <rect x="366" y="118" width="5" height="5" rx="1" fill="#FFD23F"/>
+  <rect x="356" y="130" width="12" height="3" rx="1.5" fill="#FFD23F" opacity="0.8"/>
+</g><g>
+  <circle cx="408" cy="126" r="19" fill="#0A1518" stroke="#8FA7FF" stroke-width="1.6"/>
+  <circle cx="408" cy="123" r="8" fill="#8FA7FF" opacity="0.28"/>
+  <rect x="399" y="118" width="5" height="5" rx="1" fill="#8FA7FF"/>
+  <rect x="412" y="118" width="5" height="5" rx="1" fill="#8FA7FF"/>
+  <rect x="402" y="130" width="12" height="3" rx="1.5" fill="#8FA7FF" opacity="0.8"/>
+</g><g>
+  <circle cx="454" cy="126" r="19" fill="#0A1518" stroke="#7CFFD4" stroke-width="1.6"/>
+  <circle cx="454" cy="123" r="8" fill="#7CFFD4" opacity="0.28"/>
+  <rect x="445" y="118" width="5" height="5" rx="1" fill="#7CFFD4"/>
+  <rect x="458" y="118" width="5" height="5" rx="1" fill="#7CFFD4"/>
+  <rect x="448" y="130" width="12" height="3" rx="1.5" fill="#7CFFD4" opacity="0.8"/>
+</g><g>
+  <circle cx="500" cy="126" r="19" fill="#0A1518" stroke="#38D9FF" stroke-width="1.6"/>
+  <circle cx="500" cy="123" r="8" fill="#38D9FF" opacity="0.28"/>
+  <rect x="491" y="118" width="5" height="5" rx="1" fill="#38D9FF"/>
+  <rect x="504" y="118" width="5" height="5" rx="1" fill="#38D9FF"/>
+  <rect x="494" y="130" width="12" height="3" rx="1.5" fill="#38D9FF" opacity="0.8"/>
+</g><g>
+  <circle cx="546" cy="126" r="19" fill="#0A1518" stroke="#FFB86B" stroke-width="1.6"/>
+  <circle cx="546" cy="123" r="8" fill="#FFB86B" opacity="0.28"/>
+  <rect x="537" y="118" width="5" height="5" rx="1" fill="#FFB86B"/>
+  <rect x="550" y="118" width="5" height="5" rx="1" fill="#FFB86B"/>
+  <rect x="540" y="130" width="12" height="3" rx="1.5" fill="#FFB86B" opacity="0.8"/>
+</g><g>
+  <circle cx="592" cy="126" r="19" fill="#0A1518" stroke="#7FE3FF" stroke-width="1.6"/>
+  <circle cx="592" cy="123" r="8" fill="#7FE3FF" opacity="0.28"/>
+  <rect x="583" y="118" width="5" height="5" rx="1" fill="#7FE3FF"/>
+  <rect x="596" y="118" width="5" height="5" rx="1" fill="#7FE3FF"/>
+  <rect x="586" y="130" width="12" height="3" rx="1.5" fill="#7FE3FF" opacity="0.8"/>
+</g><g>
+  <circle cx="638" cy="126" r="19" fill="#0A1518" stroke="#E8D8C3" stroke-width="1.6"/>
+  <circle cx="638" cy="123" r="8" fill="#E8D8C3" opacity="0.28"/>
+  <rect x="629" y="118" width="5" height="5" rx="1" fill="#E8D8C3"/>
+  <rect x="642" y="118" width="5" height="5" rx="1" fill="#E8D8C3"/>
+  <rect x="632" y="130" width="12" height="3" rx="1.5" fill="#E8D8C3" opacity="0.8"/>
+</g><g>
+  <circle cx="684" cy="126" r="19" fill="#0A1518" stroke="#1B3A4A" stroke-width="1.6"/>
+  <text x="684" y="131" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11" font-weight="700" fill="#6F8FA6">+23</text>
+</g>
+  <text x="40" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#4A625D">anonymous supporters · thank you for keeping the lab running · sponsor slots open</text>
+
+  <text x="40" y="200" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#6F8FA6" letter-spacing="1.5">INITIATIVES / ORGANIZATIONS</text>
+  <g>
+  <rect x="40" y="212" width="212" height="66" rx="10" fill="#070D0E" stroke="#1B3A4A"/>
+  <rect x="54" y="226" width="38" height="38" rx="8" fill="#0A1518" stroke="#38D9FF" stroke-width="1.4"/>
+  <text x="73" y="250" text-anchor="middle" font-family="Georgia,'Noto Serif SC','Songti SC',serif" font-size="20" font-weight="700" fill="#38D9FF">D</text>
+  <text x="104" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" font-weight="700" fill="#DCEBFA">DREAM LAB</text>
+  <text x="104" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="8.6" fill="#6F8FA6">independent research</text>
+</g><g>
+  <rect x="268" y="212" width="212" height="66" rx="10" fill="#070D0E" stroke="#1B3A4A"/>
+  <rect x="282" y="226" width="38" height="38" rx="8" fill="#0A1518" stroke="#7FE3FF" stroke-width="1.4"/>
+  <text x="301" y="250" text-anchor="middle" font-family="Georgia,'Noto Serif SC','Songti SC',serif" font-size="20" font-weight="700" fill="#7FE3FF">Y</text>
+  <text x="332" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" font-weight="700" fill="#DCEBFA">YXL</text>
+  <text x="332" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="8.6" fill="#6F8FA6">memory infrastructure</text>
+</g><g>
+  <rect x="496" y="212" width="212" height="66" rx="10" fill="#070D0E" stroke="#1B3A4A"/>
+  <rect x="510" y="226" width="38" height="38" rx="8" fill="#0A1518" stroke="#FFB86B" stroke-width="1.4"/>
+  <text x="529" y="250" text-anchor="middle" font-family="Georgia,'Noto Serif SC','Songti SC',serif" font-size="20" font-weight="700" fill="#FFB86B">D</text>
+  <text x="560" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" font-weight="700" fill="#DCEBFA">DreamAI</text>
+  <text x="560" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="8.6" fill="#6F8FA6">AI assistant</text>
+</g><g>
+  <rect x="724" y="212" width="212" height="66" rx="10" fill="#070D0E" stroke="#1B3A4A"/>
+  <rect x="738" y="226" width="38" height="38" rx="8" fill="#0A1518" stroke="#38D9FF" stroke-width="1.4"/>
+  <text x="757" y="250" text-anchor="middle" font-family="Georgia,'Noto Serif SC','Songti SC',serif" font-size="20" font-weight="700" fill="#38D9FF">C</text>
+  <text x="788" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" font-weight="700" fill="#DCEBFA">CyberLife</text>
+  <text x="788" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="8.6" fill="#6F8FA6">bionic platform</text>
+</g><g>
+  <rect x="952" y="212" width="212" height="66" rx="10" fill="#070D0E" stroke="#1B3A4A"/>
+  <rect x="966" y="226" width="38" height="38" rx="8" fill="#0A1518" stroke="#7FE3FF" stroke-width="1.4"/>
+  <text x="985" y="250" text-anchor="middle" font-family="Georgia,'Noto Serif SC','Songti SC',serif" font-size="20" font-weight="700" fill="#7FE3FF">D</text>
+  <text x="1016" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" font-weight="700" fill="#DCEBFA">Dream-Space</text>
+  <text x="1016" y="259" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="8.6" fill="#6F8FA6">digital realm</text>
+</g>
+  <rect x="980" y="274" width="180" height="26" rx="13" fill="#0A2530" stroke="#38D9FF" stroke-width="1.2"/>
+  <text x="1070" y="291" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" font-weight="700" fill="#38D9FF">BECOME A BACKER -&gt;</text>
+  <text x="40" y="291" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9" fill="#4A625D">STATUS: 12 BACKERS · 5 INITIATIVES · 0 ADS · 1 LAB</text>
+</svg>

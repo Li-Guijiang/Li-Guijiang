@@ -16,6 +16,7 @@
   <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/static/v1?label=GitHub&amp;message=Li--Guijiang&amp;color=1B1B22&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
   <a href="https://liguijiang.com/yxl"><img alt="Website" src="https://img.shields.io/badge/Website-liguijiang.com%2Fyxl-7FD8C4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://orcid.org/0009-0001-2552-7840"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0001--2552--7840-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
+  <a href="https://github.com/Li-Guijiang"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=Li-Guijiang&style=for-the-badge&color=38D9FF&label=PROFILE+VIEWS"></a>
 </p>
 
 <p align="center">
@@ -23,6 +24,10 @@
   <a href="https://github.com/Li-Guijiang"><img alt="Followers" src="https://img.shields.io/github/followers/Li-Guijiang?style=for-the-badge&color=F08A6B&labelColor=1B1B22"></a>
   <img alt="Stars" src="https://img.shields.io/github/stars/Li-Guijiang?style=for-the-badge&color=E8B97D&labelColor=1B1B22&label=Stars">
 </p>
+
+<div align="center">
+  <img src="./assets/retro-badges.svg" alt="Retro badges, hit counter and status" width="100%">
+</div>
 
 <h2 align="center">Dream · 李贵江</h2>
 
@@ -83,23 +88,21 @@ $ cat /etc/motto
 ## § 03 · SELECTED SYSTEMS
 
 <div align="center">
-  <img src="./assets/projects.svg" alt="Featured projects · 12 repos" width="100%">
+  <img src="./assets/projects.svg" alt="Selected systems" width="100%">
 </div>
 
-- [**YXL**](https://github.com/Li-Guijiang/YXL) — 为重要的人长期维护的专属站点。
-- [**DreamAI**](https://github.com/Li-Guijiang/DreamAI) — 通用 AI 助手：让每个人清晰地思考、自由地创造。
-- [**CyberLife**](https://github.com/Li-Guijiang/CyberLife) — 
-- [**fanzha-ai**](https://github.com/Li-Guijiang/fanzha-ai) — 国家反诈 AI API → OpenAI 兼容反向代理（学习用途）。
-- [**hackingtool**](https://github.com/Li-Guijiang/hackingtool) — ALL IN ONE 黑客工具合集（fork，学习用途）。
-- [**Social-Worker-Database**](https://github.com/Li-Guijiang/Social-Worker-Database) — 公开社工库查询站点与 Telegram 工具汇编（学习用途）。
-- [**CS-GO**](https://github.com/Li-Guijiang/CS-GO) — Dustline Windows 可玩版本与下载说明。
-- [**fire-smoke-detection-yolov8**](https://github.com/Li-Guijiang/fire-smoke-detection-yolov8) — YOLOv8 火焰与烟雾实时检测。
-- [**SmartManufacturing**](https://github.com/Li-Guijiang/SmartManufacturing) — 智能制造管理平台与数字化产线。
-- [**fengxiangxi-website**](https://github.com/Li-Guijiang/fengxiangxi-website) — 枫香溪数智乡村官网（红色文化 + 绿色产业）。
-- [**Dream-Space**](https://github.com/Li-Guijiang/Dream-Space) — 持续生长的数字空间，记录青春与柔软想象。
-- [**Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO**](https://github.com/Li-Guijiang/Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO) — GA / PSO / ACO 求解 TSP 的对比研究。
-
----
+- **YXL** — personal memory & media infrastructure
+- **DreamAI** — general-purpose AI assistant
+- **CyberLife** — embodied bionic platform
+- **fanzha-ai** — OpenAI-compatible anti-fraud proxy
+- **hackingtool** — security toolkit (fork, for study)
+- **Social-Worker-Database** — OSINT query index (for study)
+- **CS-GO** — Dustline playable Windows build
+- **fire-smoke-detection-yolov8** — real-time fire & smoke detection
+- **SmartManufacturing** — smart factory operations platform
+- **fengxiangxi-website** — digital village platform
+- **Dream-Space** — an evolving digital realm
+- **TSP** — GA / PSO / ACO comparison study
 
 ## § 04 · STACK & TOOLCHAIN
 
@@ -155,7 +158,15 @@ $ cat /etc/motto
 
 ---
 
-## § 07 · CONTRIBUTION LOG
+## § 07 · SUPPORTERS & AFFILIATIONS
+
+<div align="center">
+  <img src="./assets/supporters.svg" alt="Backers and affiliations" width="100%">
+</div>
+
+> 想出现在这里？给仓库点个 Star，或者来站点公告下面留句话。
+
+## § 08 · CONTRIBUTION LOG
 
 <div align="center">
   <img src="./assets/contribution-wall.svg" alt="Contribution Wall · uniform deep green" width="100%">
@@ -169,7 +180,12 @@ $ cat /etc/motto
 
 ---
 
-## § 08 · TERMINAL LOG
+## § 09 · TERMINAL LOG
+
+<div align="center">
+  <img src="./assets/runtime.gif" alt="Linux ops deploy terminal animation" width="100%">
+  <sub>LIVE OPS · Linux deploy &amp; telemetry in motion</sub>
+</div>
 
 <div align="center">
   <img src="./assets/sysmon.svg" alt="System monitor" width="100%">
@@ -197,7 +213,7 @@ wall-fill
 
 ---
 
-## § 09 · CONTACT & CITATION
+## § 10 · CONTACT & CITATION
 
 <p>
   <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/badge/-Li--Guijiang-1B1B22?style=flat-square&logo=github&logoColor=white"></a>
