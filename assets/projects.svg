@@ -13,7 +13,7 @@
   <rect x="44" y="108" width="3" height="126" rx="1.5" fill="#38D9FF"/>
   <text x="64" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">YXL</text>
   <text x="381" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">TS</text>
-  <text x="64" y="170" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Long-term memory & media infrastructure.</text>
+  <text x="64" y="170" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Long-term memory and media infrastructure.</text>
   <text x="64" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/YXL</text>
   <text x="381" y="212" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
@@ -69,7 +69,7 @@
   <rect x="421" y="388" width="3" height="126" rx="1.5" fill="#FFB86B"/>
   <text x="441" y="420" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fire-smoke-detection</text>
   <text x="758" y="418" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#FFB86B">PY</text>
-  <text x="441" y="450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Real-time fire & smoke detection.</text>
+  <text x="441" y="450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',sans-serif" font-size="11.5" fill="#8FB3C4">Real-time fire and smoke detection.</text>
   <text x="441" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#6F8FA6">repo: github.com/Li-Guijiang/fire-smoke-detection</text>
   <text x="758" y="492" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="9.5" fill="#38D9FF">open -&gt;</text>
 </g><g>
