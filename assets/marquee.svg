@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="46" viewBox="0 0 1200 46" role="img" aria-label="Tech marquee">
   <defs>
-    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#00FF9F"/><stop offset="50%" stop-color="#00D4FF"/><stop offset="100%" stop-color="#00D4FF"/></linearGradient>
+    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#38D9FF"/><stop offset="50%" stop-color="#7FE3FF"/><stop offset="100%" stop-color="#7FE3FF"/></linearGradient>
     <style>
       @keyframes mq { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
       .mq { animation: mq 26s linear infinite; }
     </style>
   </defs>
-  <rect x="0" y="6" width="1200" height="34" rx="17" fill="#12100D" stroke="#17322B"/>
+  <rect x="0" y="6" width="1200" height="34" rx="17" fill="#12100D" stroke="#1B3A4A"/>
   <g clip-path="url(#mclip)">
     <clipPath id="mclip"><rect x="0" y="6" width="1200" height="34" rx="17"/></clipPath>
     <g class="mq">

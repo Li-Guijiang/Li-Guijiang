@@ -4,105 +4,105 @@
     <pattern id="grid3" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.018"/></pattern>
   </defs>
   <rect width="1200" height="760" fill="#020404"/>
-  <rect x="18" y="18" width="1164" height="724" rx="20" fill="url(#bg3)" stroke="#17322B" stroke-width="1.4"/>
+  <rect x="18" y="18" width="1164" height="724" rx="20" fill="url(#bg3)" stroke="#1B3A4A" stroke-width="1.4"/>
   <rect x="18" y="18" width="1164" height="724" rx="20" fill="url(#grid3)"/>
-  <text x="44" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="20" font-weight="700" fill="#C9F7E4">Featured Projects</text>
-  <text x="44" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" fill="#5F8B80">AI / 安全 / 游戏 / Web / 数据 / 3D · 12 个仓库，全部可点</text>
+  <text x="44" y="58" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="20" font-weight="700" fill="#DCEBFA">Featured Projects</text>
+  <text x="44" y="82" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="11.5" fill="#6F8FA6">AI / 安全 / 游戏 / Web / 数据 / 3D · 12 个仓库，全部可点</text>
   <g>
-  <rect x="44" y="108" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="64" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">YXL</text>
+  <rect x="44" y="108" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="64" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">YXL</text>
   <text x="381" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3178C6">TypeScript</text>
-  <text x="64" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">为重要的人长期维护的专属站点：Next.js + FastAPI + MySQL。</text>
+  <text x="64" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">为重要的人长期维护的专属站点：Next.js + FastAPI + MySQL。</text>
   <circle cx="70" cy="216" r="3.6" fill="#3178C6"/>
   <text x="81" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">TypeScript  ·  ★ 1  ·  ⑂ 1</text>
-  <text x="381" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="381" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="421" y="108" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="441" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">DreamAI</text>
+  <rect x="421" y="108" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="441" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">DreamAI</text>
   <text x="758" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
-  <text x="441" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">通用 AI 助手：帮助每个人清晰地思考、自由地创造。</text>
+  <text x="441" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">通用 AI 助手：帮助每个人清晰地思考、自由地创造。</text>
   <circle cx="447" cy="216" r="3.6" fill="#3572A5"/>
   <text x="458" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Python  ·  ★ 3  ·  ⑂ 3</text>
-  <text x="758" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="758" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="798" y="108" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="818" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">CyberLife</text>
+  <rect x="798" y="108" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="818" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">CyberLife</text>
   <text x="1135" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
-  <text x="818" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">八肢体仿生平台：步态生成、BCI/IMU 融合与全景视觉。</text>
+  <text x="818" y="166" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">八肢体仿生平台：步态生成、BCI/IMU 融合与全景视觉。</text>
   <circle cx="824" cy="216" r="3.6" fill="#3572A5"/>
   <text x="835" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Python  ·  ★ 3  ·  ⑂ 1</text>
-  <text x="1135" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="1135" y="220" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="44" y="256" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="64" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">fanzha-ai</text>
+  <rect x="44" y="256" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="64" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fanzha-ai</text>
   <text x="381" y="286" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
-  <text x="64" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">国家反诈 AI API → OpenAI 兼容反向代理。</text>
+  <text x="64" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">国家反诈 AI API → OpenAI 兼容反向代理。</text>
   <circle cx="70" cy="364" r="3.6" fill="#3572A5"/>
   <text x="81" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Python  ·  ★ 3  ·  ⑂ 1</text>
-  <text x="381" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="381" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="421" y="256" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="441" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">hackingtool</text>
+  <rect x="421" y="256" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="441" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">hackingtool</text>
   <text x="758" y="286" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#94A3B8"></text>
-  <text x="441" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">ALL IN ONE 黑客工具合集（fork，仅学习用途）。</text>
+  <text x="441" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">ALL IN ONE 黑客工具合集（fork，仅学习用途）。</text>
   <circle cx="447" cy="364" r="3.6" fill="#94A3B8"/>
   <text x="458" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">  ·  ★ 1  ·  ⑂ 0</text>
-  <text x="758" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="758" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="798" y="256" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="818" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">Social-Worker-Database</text>
+  <rect x="798" y="256" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="818" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">Social-Worker-Database</text>
   <text x="1135" y="286" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#94A3B8"></text>
-  <text x="818" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">公开社工库查询站点与 Telegram 工具汇编（学习用途）。</text>
+  <text x="818" y="314" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">公开社工库查询站点与 Telegram 工具汇编（学习用途）。</text>
   <circle cx="824" cy="364" r="3.6" fill="#94A3B8"/>
   <text x="835" y="368" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">  ·  ★ 2  ·  ⑂ 0</text>
-  <text x="1135" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="1135" y="368" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="44" y="404" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="64" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">CS-GO</text>
+  <rect x="44" y="404" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="64" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">CS-GO</text>
   <text x="381" y="434" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#512BD4">ASP.NET</text>
-  <text x="64" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">Dustline Windows 可玩版本与下载说明。</text>
+  <text x="64" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">Dustline Windows 可玩版本与下载说明。</text>
   <circle cx="70" cy="512" r="3.6" fill="#512BD4"/>
   <text x="81" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">ASP.NET  ·  ★ 1  ·  ⑂ 0</text>
-  <text x="381" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="381" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="421" y="404" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="441" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">fire-smoke-detection-y…</text>
+  <rect x="421" y="404" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="441" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fire-smoke-detection-y…</text>
   <text x="758" y="434" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
-  <text x="441" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">YOLOv8 火焰与烟雾实时检测。</text>
+  <text x="441" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">YOLOv8 火焰与烟雾实时检测。</text>
   <circle cx="447" cy="512" r="3.6" fill="#3572A5"/>
   <text x="458" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Python  ·  ★ 0  ·  ⑂ 0</text>
-  <text x="758" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="758" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="798" y="404" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="818" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">SmartManufacturing</text>
+  <rect x="798" y="404" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="818" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">SmartManufacturing</text>
   <text x="1135" y="434" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
-  <text x="818" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">智能制造管理平台与数字化产线。</text>
+  <text x="818" y="462" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">智能制造管理平台与数字化产线。</text>
   <circle cx="824" cy="512" r="3.6" fill="#3572A5"/>
   <text x="835" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Python  ·  ★ 1  ·  ⑂ 0</text>
-  <text x="1135" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="1135" y="516" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="44" y="552" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="64" y="584" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">fengxiangxi-website</text>
+  <rect x="44" y="552" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="64" y="584" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">fengxiangxi-website</text>
   <text x="381" y="582" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#41B883">Vue</text>
-  <text x="64" y="610" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">枫香溪数智乡村官网（红色文化 + 绿色产业）。</text>
+  <text x="64" y="610" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">枫香溪数智乡村官网（红色文化 + 绿色产业）。</text>
   <circle cx="70" cy="660" r="3.6" fill="#41B883"/>
   <text x="81" y="664" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Vue  ·  ★ 1  ·  ⑂ 0</text>
-  <text x="381" y="664" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="381" y="664" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="421" y="552" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="441" y="584" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">Dream-Space</text>
+  <rect x="421" y="552" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="441" y="584" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">Dream-Space</text>
   <text x="758" y="582" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3178C6">TypeScript</text>
-  <text x="441" y="610" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">持续生长的数字空间，记录青春与柔软的想象。</text>
+  <text x="441" y="610" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">持续生长的数字空间，记录青春与柔软的想象。</text>
   <circle cx="447" cy="660" r="3.6" fill="#3178C6"/>
   <text x="458" y="664" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">TypeScript  ·  ★ 2  ·  ⑂ 0</text>
-  <text x="758" y="664" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="758" y="664" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g><g>
-  <rect x="798" y="552" width="357" height="134" rx="14" fill="#070C0D" stroke="#17322B" stroke-width="1"/>
-  <text x="818" y="584" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#C9F7E4">TSP · GA / PSO / ACO</text>
+  <rect x="798" y="552" width="357" height="134" rx="14" fill="#070C0D" stroke="#1B3A4A" stroke-width="1"/>
+  <text x="818" y="584" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="13.5" font-weight="700" fill="#DCEBFA">TSP · GA / PSO / ACO</text>
   <text x="1135" y="582" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3572A5">Python</text>
-  <text x="818" y="610" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#7FA89F">GA / PSO / ACO 求解 TSP 的对比研究。</text>
+  <text x="818" y="610" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC','Segoe UI',Roboto,sans-serif" font-size="11.5" fill="#8FB3C4">GA / PSO / ACO 求解 TSP 的对比研究。</text>
   <circle cx="824" cy="660" r="3.6" fill="#3572A5"/>
   <text x="835" y="664" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#7F8F89">Python  ·  ★ 2  ·  ⑂ 0</text>
-  <text x="1135" y="664" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#4A625D">view →</text>
+  <text x="1135" y="664" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,'Cascadia Code','Courier New',monospace" font-size="10" fill="#3D5566">view →</text>
 </g>
 </svg>
