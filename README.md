@@ -88,7 +88,7 @@ $ cat /etc/motto
 ## § 03 · SELECTED SYSTEMS
 
 <div align="center">
-  <img src="./assets/projects.svg" alt="Selected systems" width="100%">
+  <img src="./assets/projects-v2.svg" alt="Selected systems" width="100%">
 </div>
 
 - **YXL** — personal memory & media infrastructure
