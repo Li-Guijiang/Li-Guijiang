@@ -27,7 +27,7 @@
 ## 🧑‍🚀 关于我
 
 - 🧩 喜欢把一个模糊的念头，一点点变成能被打开、被使用、被记住的东西。
-- 🛠 从 Python 自动化、视觉检测，到 FastAPI 后端、Next.js 全栈，再到三维重建与 AI 应用。
+- 🛠 从 Python 自动化、视觉检测，到 FastAPI 后端、Next.js 全栈，再到 AI 助手、安全工具、游戏与三维重建。
 - 🎮 正在做一款剧情向 RPG 小游戏（企划代号 **PROJECT YXL-01**），把三维实景场景带进网页。
 - ❤️ 长期维护一个为重要的人做的专属站点：[liguijiang.com/yxl](https://liguijiang.com/yxl)
 
@@ -38,7 +38,8 @@
 | 🎮 PROJECT YXL-01 · 剧情 RPG | 企划 / 原型 |
 | 🌐 YXL 专属站点 | 长期维护 |
 | 🤖 DreamAI | 持续迭代 |
-| 🧪 各种开源小工具 | 随手更新 |
+| 🛡️ 安全 / 黑客工具研究 | 学习与实验 |
+| 🎮 独立游戏 & 3D 场景 | 持续折腾 |
 
 
 
@@ -53,17 +54,61 @@
 ## 🚀 Featured Projects
 
 <div align="center">
-  <img src="./assets/projects.svg" alt="Featured projects" width="100%">
+  <img src="./assets/projects.svg" alt="Featured projects · 12 repos" width="100%">
 </div>
 
-- [**YXL**](https://github.com/Li-Guijiang/YXL) — 为重要的人长期维护的专属站点：Next.js + FastAPI + MySQL，相册式图库与三维学院场景。
-- [**DreamAI**](https://github.com/Li-Guijiang/DreamAI) — 通用 AI 助手：帮助每个人清晰地思考、自由地创造，并对世界保持好奇。
-- [**CyberLife**](https://github.com/Li-Guijiang/CyberLife) — 八肢体仿生平台：步态生成、BCI / IMU 融合、全景视觉与 FEC 鲁棒传输。
-- [**fire-smoke-detection-yolov8**](https://github.com/Li-Guijiang/fire-smoke-detection-yolov8) — 基于 YOLOv8 的火焰与烟雾实时检测（Ultralytics + OpenCV）。
-- [**SmartManufacturing**](https://github.com/Li-Guijiang/SmartManufacturing) — 智能制造管理平台：智能工厂运营、数字化产线与数据管理。
-- [**Dream-Space**](https://github.com/Li-Guijiang/Dream-Space) — 持续生长的数字空间，用技术记录青春与柔软的想象。
+- [**YXL**](https://github.com/Li-Guijiang/YXL) — 为重要的人长期维护的专属站点。
+- [**DreamAI**](https://github.com/Li-Guijiang/DreamAI) — 通用 AI 助手：让每个人清晰地思考、自由地创造。
+- [**CyberLife**](https://github.com/Li-Guijiang/CyberLife) — 
+- [**fanzha-ai**](https://github.com/Li-Guijiang/fanzha-ai) — 国家反诈 AI API → OpenAI 兼容反向代理（学习用途）。
+- [**hackingtool**](https://github.com/Li-Guijiang/hackingtool) — ALL IN ONE 黑客工具合集（fork，学习用途）。
+- [**Social-Worker-Database**](https://github.com/Li-Guijiang/Social-Worker-Database) — 公开社工库查询站点与 Telegram 工具汇编（学习用途）。
+- [**CS-GO**](https://github.com/Li-Guijiang/CS-GO) — Dustline Windows 可玩版本与下载说明。
+- [**fire-smoke-detection-yolov8**](https://github.com/Li-Guijiang/fire-smoke-detection-yolov8) — YOLOv8 火焰与烟雾实时检测。
+- [**SmartManufacturing**](https://github.com/Li-Guijiang/SmartManufacturing) — 智能制造管理平台与数字化产线。
+- [**fengxiangxi-website**](https://github.com/Li-Guijiang/fengxiangxi-website) — 枫香溪数智乡村官网（红色文化 + 绿色产业）。
+- [**Dream-Space**](https://github.com/Li-Guijiang/Dream-Space) — 持续生长的数字空间，记录青春与柔软想象。
+- [**Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO**](https://github.com/Li-Guijiang/Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO) — GA / PSO / ACO 求解 TSP 的对比研究。
 
+## 📦 全部仓库
 
+<details>
+<summary><b>展开查看全部 20 个公开仓库</b>（按方向整理）</summary>
+
+### 🤖 AI & 智能体
+
+- [**DreamAI**](https://github.com/Li-Guijiang/DreamAI) — 通用 AI 助手：让每个人清晰地思考、自由地创造。
+- [**fanzha-ai**](https://github.com/Li-Guijiang/fanzha-ai) — 国家反诈 AI API → OpenAI 兼容反向代理（学习用途）。
+- [**inagent-temp**](https://github.com/Li-Guijiang/inagent-temp) — 面向江苏智能制造企业的产业级 AI 智能体体系。
+- [**Dream**](https://github.com/Li-Guijiang/Dream) — Natural Research · 自然研究实验。
+### 🛡️ 安全 & 社工库
+
+- [**Social-Worker-Database**](https://github.com/Li-Guijiang/Social-Worker-Database) — 公开社工库查询站点与 Telegram 工具汇编（学习用途）。
+- [**hackingtool**](https://github.com/Li-Guijiang/hackingtool) — ALL IN ONE 黑客工具合集（fork，学习用途）。
+- [**hacker**](https://github.com/Li-Guijiang/hacker) — Hacking the world, studying the world。
+### 🎮 游戏 & 视觉
+
+- [**CS-GO**](https://github.com/Li-Guijiang/CS-GO) — Dustline Windows 可玩版本与下载说明。
+- [**BlueArchive**](https://github.com/Li-Guijiang/BlueArchive) — Blue Archive 相关前端小项目。
+- [**Blender**](https://github.com/Li-Guijiang/Blender) — Blender 3D 素材与实验。
+- [**fire-smoke-detection-yolov8**](https://github.com/Li-Guijiang/fire-smoke-detection-yolov8) — YOLOv8 火焰与烟雾实时检测。
+### 🌐 Web & 产品
+
+- [**YXL**](https://github.com/Li-Guijiang/YXL) — 为重要的人长期维护的专属站点。
+- [**SmartManufacturing**](https://github.com/Li-Guijiang/SmartManufacturing) — 智能制造管理平台与数字化产线。
+- [**fengxiangxi-website**](https://github.com/Li-Guijiang/fengxiangxi-website) — 枫香溪数智乡村官网（红色文化 + 绿色产业）。
+- [**fengxiangxi**](https://github.com/Li-Guijiang/fengxiangxi) — 数智枫香溪网站。
+- [**Dream-Space**](https://github.com/Li-Guijiang/Dream-Space) — 持续生长的数字空间，记录青春与柔软想象。
+### 📊 数据 & 算法
+
+- [**Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO**](https://github.com/Li-Guijiang/Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO) — GA / PSO / ACO 求解 TSP 的对比研究。
+- [**math**](https://github.com/Li-Guijiang/math) — 数学相关实验与笔记。
+- [**Python**](https://github.com/Li-Guijiang/Python) — Python 学习与实验合集。
+### 🧪 其他
+
+- [**CyberLife**](https://github.com/Li-Guijiang/CyberLife) — CyberLife 8-limb embodied bionic platform | Gait generation, BCI/IMU fusion, panoramic vis
+
+</details>
 
 ## 🏆 Achievements
 
