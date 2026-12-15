@@ -187,7 +187,7 @@ $ cat /etc/motto
 </div>
 
 <div align="center">
-  <img src="./assets/contribution-wall.svg" alt="Contribution Wall · uniform deep green" width="100%">
+  <img src="./assets/contribution-wall-v2.svg" alt="Contribution Wall · uniform deep green" width="100%">
 </div>
 
 <picture>
