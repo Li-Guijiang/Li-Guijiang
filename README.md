@@ -45,6 +45,8 @@ I am **Dream (李贵江)**, an independent researcher and full-stack engineer wo
 
 This profile is my public lab notebook — a structured archive of working papers, systems, benchmarks, and contribution telemetry. Everything below is reproducible, versioned, and maintained in the open.
 
+> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 105,355 contributions across 28 public repositories.
+
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
 ```bash
@@ -81,6 +83,7 @@ $ cat /etc/motto
 | `TSP-2026` | [Empirical Comparison of GA, PSO and ACO on TSP](https://github.com/Li-Guijiang/Optimization-and-Performance-Comparison-of-TSP-Using-GA-PSO-and-ACO) | Optimization · Algorithms | Working Paper |
 | `SMF-2026` | [SmartManufacturing: Digital-Twin Operations Platform](https://github.com/Li-Guijiang/SmartManufacturing) | Industrial AI · Systems | Technical Report |
 | `FXX-2026` | [Fengxiangxi: A Digital Village Platform](https://github.com/Li-Guijiang/fengxiangxi-website) | HCI · Web | Technical Report |
+| `HST-2026` | [A Decade of Personal Logs: 2016–2026](https://github.com/Li-Guijiang/history-archive) | Data · Systems | Archive |
 | `DSG-2026` | [Dream-Space: An Evolving Digital Realm](https://github.com/Li-Guijiang/Dream-Space) | Generative Systems | Ongoing |
 
 ---
@@ -103,6 +106,8 @@ $ cat /etc/motto
 - **fengxiangxi-website** — digital village platform
 - **Dream-Space** — an evolving digital realm
 - **TSP** — GA / PSO / ACO comparison study
+- **dream-notebook** — public lab notebook (133 merged PRs)
+- **history-archive** — 2016–2025 archive
 
 ## § 04 · STACK & TOOLCHAIN
 
@@ -123,6 +128,11 @@ $ cat /etc/motto
 ## § 05 · TELEMETRY & METRICS
 
 <div align="center">
+  <img src="./assets/hexagon.svg" alt="Hexagon Warrior activity radar" width="100%">
+  <sub>六边形战士 · six-axis activity matrix (self-assessment, each axis normalized to its own max)</sub>
+</div>
+
+<div align="center">
   <img src="./assets/stats.svg" alt="GitHub stats · contribution heatmap" width="100%">
 </div>
 
@@ -134,8 +144,12 @@ $ cat /etc/motto
 
 ## § 06 · RECOGNITION
 
+<div align="center">
+  <img src="./assets/honors.svg" alt="Honor Wall" width="100%">
+</div>
+
 <p align="center">
-  <img src="./assets/achievements/pull-shark-bronze.png" width="88" alt="Pull Shark">
+  <img src="./assets/achievements/pull-shark-silver.png" width="88" alt="Pull Shark Silver">
   &nbsp;&nbsp;&nbsp;
   <img src="./assets/achievements/quickdraw.png" width="88" alt="Quickdraw">
   &nbsp;&nbsp;&nbsp;
@@ -144,13 +158,13 @@ $ cat /etc/motto
 
 <table align="center">
   <tr>
-    <td align="center" width="33%"><b>Pull Shark</b><br/><sub>Bronze · 合并 Pull Request</sub></td>
-    <td align="center" width="33%"><b>Quickdraw</b><br/><sub>5 分钟内关闭 issue</sub></td>
-    <td align="center" width="33%"><b>YOLO</b><br/><sub>无审查合并 PR</sub></td>
+    <td align="center" width="33%"><b>Pull Shark</b><br/><sub>Silver ×3 · 133 merged PRs</sub></td>
+    <td align="center" width="33%"><b>Quickdraw</b><br/><sub>issue closed within minutes</sub></td>
+    <td align="center" width="33%"><b>YOLO</b><br/><sub>merged without review</sub></td>
   </tr>
 </table>
 
-<p align="center"><sub>以上均为 GitHub 官方成就，由真实操作获得 · 下一个目标：Pair Extraordinaire / Starstruck / Galaxy Brain</sub></p>
+<p align="center"><sub>官方成就均由真实 GitHub 操作获得；自定义成就为 lab 自评 · 下一个目标：Pair Extraordinaire / Starstruck / Galaxy Brain</sub></p>
 
 <div align="center">
   <img src="./assets/trophies.svg" alt="Trophy Room" width="100%">
@@ -167,6 +181,10 @@ $ cat /etc/motto
 > 想出现在这里？给仓库点个 Star，或者来站点公告下面留句话。
 
 ## § 08 · CONTRIBUTION LOG
+
+<div align="center">
+  <img src="./assets/timeline.svg" alt="Contribution years 2016 to 2026" width="100%">
+</div>
 
 <div align="center">
   <img src="./assets/contribution-wall.svg" alt="Contribution Wall · uniform deep green" width="100%">
@@ -207,8 +225,8 @@ CyberLife
 Dream-Space
 DreamAI
 YXL
-daily-log
-wall-fill
+dream-notebook
+history-archive
 ```
 
 ---
