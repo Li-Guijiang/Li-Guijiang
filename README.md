@@ -45,7 +45,7 @@ I am **Dream (李贵江)**, an independent researcher and full-stack engineer wo
 
 This profile is my public lab notebook — a structured archive of working papers, systems, benchmarks, and contribution telemetry. Everything below is reproducible, versioned, and maintained in the open.
 
-> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 105,444 contributions across 29 public repositories.
+> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 105,657 contributions across 31 public repositories.
 
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
