@@ -45,7 +45,7 @@ I am **Dream (李贵江)**, an independent researcher and full-stack engineer wo
 
 This profile is my public lab notebook — a structured archive of working papers, systems, benchmarks, and contribution telemetry. Everything below is reproducible, versioned, and maintained in the open.
 
-> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 105,355 contributions across 28 public repositories.
+> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 105,444 contributions across 29 public repositories.
 
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
@@ -184,6 +184,7 @@ $ cat /etc/motto
 
 <div align="center">
   <img src="./assets/timeline.svg" alt="Contribution years 2016 to 2026" width="100%">
+  <sub>Natural distribution 2016–2025 (blank days + varied shades) · 2026 full green · year tabs start at 2016</sub>
 </div>
 
 <div align="center">
@@ -226,6 +227,7 @@ Dream-Space
 DreamAI
 YXL
 dream-notebook
+decade-log
 history-archive
 ```
 
