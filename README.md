@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Li-Guijiang?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-26-1F6FEB?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/Li-Guijiang?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/Repos-32-1F6FEB?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/Li-Guijiang"><img alt="Followers" src="https://img.shields.io/github/followers/Li-Guijiang?style=for-the-badge&color=F08A6B&labelColor=1B1B22"></a>
   <img alt="Stars" src="https://img.shields.io/github/stars/Li-Guijiang?style=for-the-badge&color=E8B97D&labelColor=1B1B22&label=Stars">
 </p>
@@ -45,7 +45,7 @@ I am **Dream (李贵江)**, an independent researcher and full-stack engineer wo
 
 This profile is my public lab notebook — a structured archive of working papers, systems, benchmarks, and contribution telemetry. Everything below is reproducible, versioned, and maintained in the open.
 
-> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 106,860 contributions across 31 public repositories.
+> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 106,861 contributions across 32 public repositories.
 
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
