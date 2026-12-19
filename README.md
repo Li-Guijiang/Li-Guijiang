@@ -45,7 +45,7 @@ I am **Dream (李贵江)**, an independent researcher and full-stack engineer wo
 
 This profile is my public lab notebook — a structured archive of working papers, systems, benchmarks, and contribution telemetry. Everything below is reproducible, versioned, and maintained in the open.
 
-> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 105,657 contributions across 31 public repositories.
+> **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 106,860 contributions across 31 public repositories.
 
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
@@ -108,6 +108,8 @@ $ cat /etc/motto
 - **TSP** — GA / PSO / ACO comparison study
 - **dream-notebook** — public lab notebook (133 merged PRs)
 - **history-archive** — 2016–2025 archive
+- **[skyline-express](https://github.com/Li-Guijiang/skyline-express)** — 1:1 mirror of a WebGL 3D rail journey (original by Qiuzizhao)
+- **[YXL × Skyline Express](https://liguijiang.com/yxl/skyline-express)** — live 3D experience inside the site
 
 ## § 04 · STACK & TOOLCHAIN
 
@@ -229,6 +231,7 @@ YXL
 dream-notebook
 decade-log
 history-archive
+skyline-express
 ```
 
 ---
