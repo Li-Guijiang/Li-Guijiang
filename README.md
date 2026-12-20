@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/static/v1?label=GitHub&amp;message=Li--Guijiang&amp;color=1B1B22&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://liguijiang.com/yxl"><img alt="Website" src="https://img.shields.io/badge/Website-liguijiang.com%2Fyxl-7FD8C4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://liguijiang.com"><img alt="Website" src="https://img.shields.io/badge/Website-liguijiang.com-7FD8C4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://orcid.org/0009-0001-2552-7840"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0001--2552--7840-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a>
   <a href="https://github.com/Li-Guijiang"><img alt="Profile views" src="https://komarev.com/ghpvc/?username=Li-Guijiang&style=for-the-badge&color=38D9FF&label=PROFILE+VIEWS"></a>
 </p>
@@ -46,6 +46,8 @@ I am **Dream (李贵江)**, an independent researcher and full-stack engineer wo
 This profile is my public lab notebook — a structured archive of working papers, systems, benchmarks, and contribution telemetry. Everything below is reproducible, versioned, and maintained in the open.
 
 > **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 106,861 contributions across 32 public repositories.
+>
+> **One domain · 2026** — [liguijiang.com](https://liguijiang.com): DreamAI at the root, [Dream Space](https://liguijiang.com/dream) under `/dream`.
 
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
@@ -76,7 +78,7 @@ $ cat /etc/motto
 
 | ID | Title | Domain | Status |
 | :--- | :--- | :--- | :--- |
-| `YXL-2026` | [YXL: A Long-Term Personal Memory & Media Infrastructure](https://github.com/Li-Guijiang/YXL) | Systems · Web | Technical Report |
+| `LGJ-2026` | [LGJ: A Unified Personal AI & Digital Space](https://github.com/Li-Guijiang/LGJ) | Systems · AI · Web | Technical Report |
 | `DAI-2025` | [DreamAI: A General-Purpose AI Assistant Architecture](https://github.com/Li-Guijiang/DreamAI) | AI · Agents | Working Paper |
 | `CBL-2026` | [CyberLife: An 8-Limb Embodied Bionic Platform](https://github.com/Li-Guijiang/CyberLife) | Bionics · Control | Technical Report |
 | `FSD-2026` | [Real-Time Fire & Smoke Detection with YOLOv8](https://github.com/Li-Guijiang/fire-smoke-detection-yolov8) | Computer Vision | Technical Report |
@@ -94,7 +96,8 @@ $ cat /etc/motto
   <img src="./assets/projects-v2.svg" alt="Selected systems" width="100%">
 </div>
 
-- **YXL** — personal memory & media infrastructure
+- **LGJ** — unified personal AI platform (DreamAI + Dream Space)
+- **Dream Space** — personal space, 3DGS academy, Skyline Express
 - **DreamAI** — general-purpose AI assistant
 - **CyberLife** — embodied bionic platform
 - **fanzha-ai** — OpenAI-compatible anti-fraud proxy
@@ -109,7 +112,7 @@ $ cat /etc/motto
 - **dream-notebook** — public lab notebook (133 merged PRs)
 - **history-archive** — 2016–2025 archive
 - **[skyline-express](https://github.com/Li-Guijiang/skyline-express)** — 1:1 mirror of a WebGL 3D rail journey (original by Qiuzizhao)
-- **[YXL × Skyline Express](https://liguijiang.com/yxl/skyline-express)** — live 3D experience inside the site
+- **[Dream Space × Skyline Express](https://liguijiang.com/dream/skyline-express)** — live 3D experience inside the site
 
 ## § 04 · STACK & TOOLCHAIN
 
@@ -215,19 +218,15 @@ $ cat /etc/motto
 
 
 ```bash
-$ git -C YXL log --oneline -6
-1f975aa fix(developer): 
-7b43f9e feat(notice): 
-926bb47 fix(developer): 
-4a4f815 chore(about): 
-b956317 fix(developer): 
-e1ce199 fix(developer): 
+$ git -C LGJ log --oneline -2
+5b3f1ac feat: unify DreamAI + Dream Space at liguijiang.com (LGJ)
+11fdc61 Initial commit
 
 $ tree -L 1
 CyberLife
 Dream-Space
 DreamAI
-YXL
+LGJ
 dream-notebook
 decade-log
 history-archive
@@ -240,7 +239,7 @@ skyline-express
 
 <p>
   <a href="https://github.com/Li-Guijiang"><img alt="GitHub" src="https://img.shields.io/badge/-Li--Guijiang-1B1B22?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://liguijiang.com/yxl"><img alt="Blog" src="https://img.shields.io/badge/-liguijiang.com%2Fyxl-7FD8C4?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://liguijiang.com"><img alt="Website" src="https://img.shields.io/badge/-liguijiang.com-7FD8C4?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://orcid.org/0009-0001-2552-7840"><img alt="ORCID" src="https://img.shields.io/badge/-ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
 </p>
 
