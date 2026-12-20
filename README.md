@@ -218,7 +218,8 @@ $ cat /etc/motto
 
 
 ```bash
-$ git -C LGJ log --oneline -2
+$ git -C LGJ log --oneline -3
+289e775 docs: refresh root screenshot after Dream Space sidebar polish
 5b3f1ac feat: unify DreamAI + Dream Space at liguijiang.com (LGJ)
 11fdc61 Initial commit
 
