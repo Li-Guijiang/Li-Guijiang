@@ -218,10 +218,11 @@ $ cat /etc/motto
 
 
 ```bash
-$ git -C LGJ log --oneline -3
+$ git -C LGJ log --oneline -4
+9c720c6 chore: set admin credentials to LGJ / 406727 (bcrypt only), photo modal default + admin login defaults
+7fbec80 fix: keep Dream Space welcome brand on one line on mobile
 b01afc8 feat: Dream Space rebrand, DreamAI hero + floating widget, remove Live2D; real name only on developer page
 5feaec8 feat: restore original YXL design at root, add chibi avatar, move DreamAI to /ai
-289e775 docs: refresh root screenshot after Dream Space sidebar polish
 
 $ tree -L 1
 CyberLife
