@@ -47,7 +47,7 @@ This profile is my public lab notebook — a structured archive of working paper
 
 > **10-year archive · 2016 → 2026** — 133 merged pull requests, 116 code reviews, 9 issues and 106,861 contributions across 32 public repositories.
 >
-> **One domain · 2026** — [liguijiang.com](https://liguijiang.com): DreamAI at the root, [Dream Space](https://liguijiang.com/dream) under `/dream`.
+> **One domain · 2026** — [liguijiang.com](https://liguijiang.com): [Dream 专属站点](https://liguijiang.com) at the root (original YXL-style design restored), [DreamAI](https://liguijiang.com/ai) at `/ai`.
 
 **Keywords** · `AI Agents` `Full-Stack Systems` `3D Reconstruction` `Web Performance` `Human–Computer Interaction` `Visual Novels` `Game Design`
 
@@ -96,8 +96,8 @@ $ cat /etc/motto
   <img src="./assets/projects-v2.svg" alt="Selected systems" width="100%">
 </div>
 
-- **LGJ** — unified personal AI platform (DreamAI + Dream Space)
-- **Dream Space** — personal space, 3DGS academy, Skyline Express
+- **LGJ** — unified personal AI platform (root personal site + DreamAI at `/ai`)
+- **Dream 专属站点** — root personal site, 3DGS academy, Skyline Express
 - **DreamAI** — general-purpose AI assistant
 - **CyberLife** — embodied bionic platform
 - **fanzha-ai** — OpenAI-compatible anti-fraud proxy
@@ -112,7 +112,7 @@ $ cat /etc/motto
 - **dream-notebook** — public lab notebook (133 merged PRs)
 - **history-archive** — 2016–2025 archive
 - **[skyline-express](https://github.com/Li-Guijiang/skyline-express)** — 1:1 mirror of a WebGL 3D rail journey (original by Qiuzizhao)
-- **[Dream Space × Skyline Express](https://liguijiang.com/dream/skyline-express)** — live 3D experience inside the site
+- **[Dream 专属站点 × Skyline Express](https://liguijiang.com/skyline-express)** — live 3D experience inside the site
 
 ## § 04 · STACK & TOOLCHAIN
 
@@ -218,7 +218,8 @@ $ cat /etc/motto
 
 
 ```bash
-$ git -C LGJ log --oneline -3
+$ git -C LGJ log --oneline -4
+5feaec8 feat: restore original YXL design at root, add chibi avatar, move DreamAI to /ai
 289e775 docs: refresh root screenshot after Dream Space sidebar polish
 5b3f1ac feat: unify DreamAI + Dream Space at liguijiang.com (LGJ)
 11fdc61 Initial commit
